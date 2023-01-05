@@ -1,0 +1,622 @@
+fileFormatVersion: 2
+guid: f9465739d03809b4480efdcbae9a3a5e
+ModelImporter:
+  serializedVersion: 20200
+  internalIDToNameTable: []
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Blade
+    second: {fileID: 2100000, guid: d7b20dbe65e4a4d4cb5a4b7b75db36c0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_BladeHolder
+    second: {fileID: 2100000, guid: 7742c32b3c3816249adaeaa2032a5452, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_BladeNails
+    second: {fileID: 2100000, guid: cd5fee38b7455ce47b47fb1de977c11c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_ClawHolder
+    second: {fileID: 2100000, guid: 0ba8353e20ef9c84288e1a73897b0eb2, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RB_BaseRotate01
+    second: {fileID: 2100000, guid: deededa157ef35c428d4219bc6e38b0d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RB_BaseRotate02
+    second: {fileID: 2100000, guid: b25c744c164b0514dae023aa184abcc3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RB_BaseRotate03
+    second: {fileID: 2100000, guid: a11addd01e0f63c4495a86c88551cf36, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RB_BaseStatic
+    second: {fileID: 2100000, guid: 934588178b119494aa2bc6dc6266ab50, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RB_Elbow01
+    second: {fileID: 2100000, guid: 03d6a36659a9e0a4c8155b0b15189e3d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RB_Leg01_Base
+    second: {fileID: 2100000, guid: 4f84c44a9dbc7d44887c5396b22b26cf, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RB_Leg01_Bottom
+    second: {fileID: 2100000, guid: 9618cc601b394e5468150ea258f6a4e3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RB_Leg01_Nails
+    second: {fileID: 2100000, guid: d1b5e415d82a68942953352f02702d98, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RB_Leg01_Top
+    second: {fileID: 2100000, guid: 78554f983d9eefd49a7ba3e23e2051af, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RB_Leg02_Base
+    second: {fileID: 2100000, guid: 3eecaaa523d9ce14ea958952ccaf9b44, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RB_Leg02_Bottom01
+    second: {fileID: 2100000, guid: efe007afeba61774bb41b7fb266b7a28, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RB_Leg02_Bottom02
+    second: {fileID: 2100000, guid: c86cc3652b9b07842ba22cdb12c648e6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RB_Leg02_Nails
+    second: {fileID: 2100000, guid: 202d86ac05ae7c8488ef3ddaf82ddb79, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RB_Leg02_Top
+    second: {fileID: 2100000, guid: 40743b30f19b06f44b379860444f24d8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RB_TipBase
+    second: {fileID: 2100000, guid: e6c4269f973238f478974e81fd53b12e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RB_TipColor
+    second: {fileID: 2100000, guid: 9b59f8cccc76cae4f8db461601738524, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RB_TipHolder
+    second: {fileID: 2100000, guid: 4d2ea95f4d580204fb6f517d29e3c5c4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RB_TipNails
+    second: {fileID: 2100000, guid: 4fa13407dcdab6849be49fed550224bf, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RG_BaseRotate01
+    second: {fileID: 2100000, guid: 5e5bdc3de5af60440a3a4755be5814cb, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RG_BaseRotate02
+    second: {fileID: 2100000, guid: 7f3fb0800a78ad846bd97a7a74970829, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RG_BaseRotate03
+    second: {fileID: 2100000, guid: 8b8cb0998a7b3c043ad05e18874f6eba, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RG_BaseStatic
+    second: {fileID: 2100000, guid: 2a3582de111f6e343a91059131559ed2, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RG_Elbow01
+    second: {fileID: 2100000, guid: c10bdf931f00f554aad95cfc8c416b7a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RG_Elbow02
+    second: {fileID: 2100000, guid: 3b5e67b0264ad6a4aa0d10e5b0a112e8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RG_Elbow03
+    second: {fileID: 2100000, guid: 85aae0c401d5a0045bb692965a339226, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RG_Leg01_Base
+    second: {fileID: 2100000, guid: d71bd487ee4644141b56b42ba063e293, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RG_Leg01_Bot
+    second: {fileID: 2100000, guid: 9a31f32102a03664b87a214e7101f23f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RG_Leg01_Nails
+    second: {fileID: 2100000, guid: 7dffec0195f8eed42aff1c053acad4bf, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RG_Leg01_Top
+    second: {fileID: 2100000, guid: 555a31ff6b7c641469daf7311625768d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RG_Leg02_Base
+    second: {fileID: 2100000, guid: b4fd5361de9d7854a98205aa1605d662, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RG_Leg02_Bottom
+    second: {fileID: 2100000, guid: 1dea14c4e3dc3444d92830e26cd12788, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RG_Leg02_Nails
+    second: {fileID: 2100000, guid: c6f1684709e05284c834521d533f3b6a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RG_Leg02_Powers
+    second: {fileID: 2100000, guid: ab8628b44dd94f741b1b22d22ac451c2, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RG_TipBase
+    second: {fileID: 2100000, guid: 8f6adfb273b90064885407200e757584, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RG_TipColor
+    second: {fileID: 2100000, guid: 49c0b3897f8b26b45a1c1469115c02aa, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RG_TipHolder
+    second: {fileID: 2100000, guid: 7d05b9fc6a0176147bde21d88c773b7c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RG_TipNails
+    second: {fileID: 2100000, guid: 49052df989137734886298a1bc4e14d9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RI_BaseRotate
+    second: {fileID: 2100000, guid: f12beffd48f5c214a904241feb6d492a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RI_BaseRotate2
+    second: {fileID: 2100000, guid: 9d6ad82afc83f044e9db699c62bf6fbd, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RI_BaseRotate3
+    second: {fileID: 2100000, guid: d79dc211157aec34d83302ef36e810a8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RI_BaseStatic
+    second: {fileID: 2100000, guid: 619f7e79cdadabc40be76a5fdc219455, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RI_Elbow
+    second: {fileID: 2100000, guid: 44af9ef69399d634bbae386e06a8429c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RI_Leg01_Base
+    second: {fileID: 2100000, guid: 6d4bea4aecd516d44bf00f5a859771a4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RI_Leg01_Bottom
+    second: {fileID: 2100000, guid: 604814ba721062147bf891cbff2dd7fd, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RI_Leg01_Nails
+    second: {fileID: 2100000, guid: 11a5aa66897613f44828a35b7069d2bf, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RI_Leg01_Top
+    second: {fileID: 2100000, guid: 823d1ffe3a94de14a887472b56770009, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RI_Leg02_Base
+    second: {fileID: 2100000, guid: 5ad6069b8f7c4774dbd9d2931980d3c7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RI_Leg02_Bot
+    second: {fileID: 2100000, guid: 243fc255784175a48abb48d0fdb6da87, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RI_Leg02_Extrude
+    second: {fileID: 2100000, guid: 82a0dd1d1dc154245bac65552e93c48e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RI_Leg02_Nails
+    second: {fileID: 2100000, guid: ded89e2561e5b7c4e9df1a716aabaa80, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RI_Leg02_Tip
+    second: {fileID: 2100000, guid: b632fbbf85d2c8047b426a777a18c009, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RI_TipBase
+    second: {fileID: 2100000, guid: cad6fcec8d1859148b82bb0c1f6ca76c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RI_TipColor
+    second: {fileID: 2100000, guid: dfa326d77fa4555479e0003143a586ca, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RI_Tip_Holder
+    second: {fileID: 2100000, guid: cad6fcec8d1859148b82bb0c1f6ca76c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RI_Tip_Nails
+    second: {fileID: 2100000, guid: dfa326d77fa4555479e0003143a586ca, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RP_BaseRotate01
+    second: {fileID: 2100000, guid: 91f92fd976f3ff2429ad8d6f46533a98, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RP_BaseRotate02
+    second: {fileID: 2100000, guid: cc460504f9ef2524e8ebeb3fbb2f56c5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RP_BaseRotate03
+    second: {fileID: 2100000, guid: f82cc6cd775f4b347bc6fe4d8889cecf, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RP_BaseStatic
+    second: {fileID: 2100000, guid: 55f50385f20b1144fa0eba5b74b262f8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RP_Elbow01
+    second: {fileID: 2100000, guid: 4a54f11e20169024180a175cfecceab4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RP_Elbow02
+    second: {fileID: 2100000, guid: 183b2d25579e77c4cb94b201d39c237a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RP_Elbow03
+    second: {fileID: 2100000, guid: 468831c61230b9544b46258d51bf353f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RP_Leg01_Base
+    second: {fileID: 2100000, guid: f064dd43c200f0d489be4bba709dd37a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RP_Leg01_Bottom
+    second: {fileID: 2100000, guid: bf3233f683a8a474c9ab69eff07e77d0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RP_Leg01_Nails
+    second: {fileID: 2100000, guid: cd87686a417437d4cb6310bb5c28b3fc, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RP_Leg01_Top
+    second: {fileID: 2100000, guid: 7935c48b6cdf02b459cf96d7055a23e1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RP_Leg02_Base
+    second: {fileID: 2100000, guid: 5cb08058ef2e2c4459e1a8798d4f4685, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RP_Leg02_Bottom
+    second: {fileID: 2100000, guid: 7604278f9f97786498a6ff868714730e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RP_Leg02_Nails
+    second: {fileID: 2100000, guid: 16e8dfed03b9ad0438e9806167cd9e5c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RP_Leg02_Powers
+    second: {fileID: 2100000, guid: 2f0cd8192a3f2804592b93bc0a5d9875, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RS_BaseRotate01
+    second: {fileID: 2100000, guid: b7a8eec6c2e46a042aeddcbc23b8eef0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RS_BaseRotate02
+    second: {fileID: 2100000, guid: 6fa8ded17cbe86f4fa4fafe74b4085e3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RS_BaseRotate03
+    second: {fileID: 2100000, guid: c160cf2c457c1e648a08e1fa666abce5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RS_BaseStatic
+    second: {fileID: 2100000, guid: b38f752c970440744bceecdb0d0898af, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RS_Elbow01
+    second: {fileID: 2100000, guid: c2af36be62299134a9333db312bc0011, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RS_Emissive
+    second: {fileID: 2100000, guid: 5403d924b62ef364b8d2f77a22c41531, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RS_Leg01_Base
+    second: {fileID: 2100000, guid: e8a864ecddec39640b3dc914bae116d0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RS_Leg01_Bot
+    second: {fileID: 2100000, guid: aabde9ae242824c43887850b2ceb2572, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RS_Leg01_Nails
+    second: {fileID: 2100000, guid: e913ac735c39fa24c80f6e34172cd7db, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RS_Leg01_Powers
+    second: {fileID: 2100000, guid: 918bfb0d4c1a1cd44b2a3c4bbe813dee, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RS_Leg01_Top
+    second: {fileID: 2100000, guid: 6464a5054cc0aca4a958788b672ba8bf, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RS_Leg02_Base
+    second: {fileID: 2100000, guid: d6c84824fa2f54848aa2235d5d47b047, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RS_Leg02_Bottom
+    second: {fileID: 2100000, guid: 7219ce8d77f647b4086bcbb447d0c4c2, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RS_Leg02_Nails
+    second: {fileID: 2100000, guid: 7f58524660aafcf46a14f949b633043e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RS_Leg02_Top
+    second: {fileID: 2100000, guid: 17af8f3bd2bae6c40845137020242a99, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RS_Tip_Base
+    second: {fileID: 2100000, guid: e4dad026270c67a4abef9424805447fc, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RS_Tip_Color
+    second: {fileID: 2100000, guid: 8f3242a9a3c95b04b927b8cda09a100f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RS_Tip_Holder
+    second: {fileID: 2100000, guid: ac24cc960dea82d4a8c0bcf86f2a18cb, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RS_Tip_Nails
+    second: {fileID: 2100000, guid: 91990f63df25b4e469f36deca386c48a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RW_BaseRotate
+    second: {fileID: 2100000, guid: fdcb92b5854c7744a83d6b186accf6d0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RW_BaseStatic
+    second: {fileID: 2100000, guid: cadc689f659ae0a4d9b648df87d3c524, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RW_Elbow01
+    second: {fileID: 2100000, guid: 0817a2db777761741addc74c5f476f78, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RW_Iron
+    second: {fileID: 2100000, guid: 51a434b9f6e5b794da3f87eb97b521cf, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RW_Leather
+    second: {fileID: 2100000, guid: 7e791b747298ddf4181a98b1009d0a8f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RW_Nail01
+    second: {fileID: 2100000, guid: c6d59859f2d4db54b94573a794c2f7cb, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RW_Nail02
+    second: {fileID: 2100000, guid: 7905a43264c73c84488e27ba6ea69901, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RW_TipBase
+    second: {fileID: 2100000, guid: 4447405858c11b644bc3737be9ea8eee, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RW_Wood
+    second: {fileID: 2100000, guid: dbc6e609d8310024d8a7cdc959d39173, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RW_Wood2
+    second: {fileID: 2100000, guid: a98e699a0814ab44a9418cf878523c20, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_RW_Wood3
+    second: {fileID: 2100000, guid: dcd0912d363b8bd41b33979418ab0c96, type: 2}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    motionNodeName: 
+    rigImportErrors: 
+    rigImportWarnings: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 2
+  humanoidOversampling: 1
+  avatarSetup: 0
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
